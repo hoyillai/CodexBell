@@ -9,8 +9,8 @@
 <key>CFBundleIdentifier</key><string>local.hongyi.CodexBell</string>
 <key>CFBundlePackageType</key><string>APPL</string>
 <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
-<key>CFBundleShortVersionString</key><string>1.2.1</string>
-<key>CFBundleVersion</key><string>4</string>
+<key>CFBundleShortVersionString</key><string>1.2.2</string>
+<key>CFBundleVersion</key><string>5</string>
 <key>NSHumanReadableCopyright</key><string>© 2026 Hongyi Lai</string>
 <key>BellAuthor</key><string>Hongyi Lai</string>
 <key>BellGitHub</key><string>hoyillai</string>

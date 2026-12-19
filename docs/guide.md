@@ -6,9 +6,9 @@
 
 需要 macOS 14 或更高版本。先在本机用 Codex 开始一次对话，让它建立本地任务记录。
 
-在 [GitHub Releases](https://github.com/hoyillai/CodexBell/releases/latest) 的 **Assets** 下选择名字以 `-macOS.zip` 结尾的安装包。页面底部的 **Source code** 是给开发者的源码包。如果遇到 404，请确认已登录能访问该私有仓库的账号。
+在 [GitHub Releases](https://github.com/hoyillai/CodexBell/releases/latest) 的 **Assets** 下选择名字以 `-macOS.zip` 结尾的安装包。页面底部的 **Source code** 是给开发者的源码包。无需登录 GitHub 即可下载。
 
-1. 双击 ZIP，在解压后的「Codex 小铃铛」文件夹里找到蓝色铃铛图标和 `安装指南.html`。
+1. 双击 ZIP，在解压后的「Codex 小铃铛」文件夹里找到蓝色铃铛图标、`安装指南.html` 和 `LICENSE.txt`。
 2. 打开 **Codex 小铃铛**。可以保留默认选项，也可以先关闭「登录时自动启动」或「配置即时审批提醒」。
 3. 点 **安装并启动**。安装完成后，可移走下载目录里的副本。
 
@@ -25,11 +25,11 @@
 <details>
 <summary>可选的文件完整性检查</summary>
 
-把同一发行页的 ZIP 和同名 `.sha256` 文件下载到同一目录。1.2.1 的默认下载位置可使用以下命令。
+把同一发行页的 ZIP 和同名 `.sha256` 文件下载到同一目录。1.2.2 的默认下载位置可使用以下命令。
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c CodexBell-1.2.1-macOS.zip.sha256
+shasum -a 256 -c CodexBell-1.2.2-macOS.zip.sha256
 ```
 
 结果应为文件名和 `OK`。若不一致，请停止安装并重新获取原始文件。校验和用于比对文件，不能证明发布者身份。
@@ -72,7 +72,7 @@ shasum -a 256 -c CodexBell-1.2.1-macOS.zip.sha256
 | 暂停所有提醒 | 关闭右上角总开关。重新打开后接收新事件 |
 | 让声音完整播放 | 关闭「操作 Codex 时停声」。已提交回答或审批仍会结束对应请求的提示音 |
 | 查看近期提醒 | 点 **… → 最近提醒**。本次运行最多保留八条提醒的时间和类型 |
-| 查看版本与作者 | 点 **… → 关于 Codex 小铃铛**。在 **安装与使用** 中还能打开作者主页 |
+| 查看版本、作者与 MIT 许可 | 点 **… → 关于 Codex 小铃铛**。在 **安装与使用** 中还能打开作者主页 |
 
 ## 常见问题
 

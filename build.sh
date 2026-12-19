@@ -13,6 +13,7 @@ if [[ ! -f .build/Bell.icns || Tools/Icon.swift -nt .build/Bell.icns ]]; then
     iconutil --convert icns .build/Bell.iconset --output .build/Bell.icns
 fi
 cp .build/Bell.icns "$app/Contents/Resources/Bell.icns"
+cp LICENSE "$app/Contents/Resources/LICENSE.txt"
 cp Distribution/Review.command "$app/Contents/Resources/Review.command"
 chmod 755 "$app/Contents/Resources/Review.command"
 for arch in arm64 x86_64; do

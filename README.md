@@ -7,12 +7,12 @@
 <p align="center">在 Mac 上等 Codex 跑任务时，放心去做别的事。需要你回应，或工作已经完成，它就会响。</p>
 
 <p align="center">
-  <strong><a href="https://github.com/hoyillai/CodexBell/releases/download/v1.2.1/CodexBell-1.2.1-macOS.zip">下载 macOS 版 1.2.1</a></strong> ·
+  <strong><a href="https://github.com/hoyillai/CodexBell/releases/download/v1.2.2/CodexBell-1.2.2-macOS.zip">下载 macOS 版 1.2.2</a></strong> ·
   <a href="docs/guide.md">图文教程</a> ·
   <a href="https://github.com/hoyillai/CodexBell/releases">全部版本</a>
 </p>
 
-<p align="center">macOS 14 及以上 · Apple 芯片与 Intel 通用 · 中文菜单栏应用</p>
+<p align="center">macOS 14 及以上 · Apple 芯片与 Intel 通用 · 中文菜单栏应用 · <a href="LICENSE">免费开源 · MIT</a></p>
 
 ## 三种提醒
 
@@ -33,13 +33,13 @@
 
 ## 第一次使用
 
-1. 在这台 Mac 上用 Codex 开始一次本地对话，再下载上方的 **CodexBell-1.2.1-macOS.zip**。安装包内自带离线教程。
+1. 在这台 Mac 上用 Codex 开始一次本地对话，再下载上方的 **CodexBell-1.2.2-macOS.zip**。安装包内自带离线教程。
 2. 在访达解压，双击 **Codex 小铃铛**，点 **安装并启动**。应用装在个人「应用程序」目录，日常使用无需终端。
 3. 点 **试听**，再点 **完成**。屏幕顶部出现小铃铛，点开即可设置。
 
 如需即时收到命令审批提示，请在 Codex 的 Hooks 设置或 CLI 的 `/hooks` 界面亲自核对并信任 `PermissionRequest` 下的 `BellHook`。[查看具体步骤](docs/guide.md#approval)。助手只报告事件，批准或拒绝仍由你决定。
 
-> 当前安装包使用本机签名，尚未通过 Apple 公证。如果 macOS 阻止打开，请先核对来源，参阅[首次打开说明](docs/guide.md#first-open)。仓库为私有时，下载链接需要相应的 GitHub 访问权限。
+> 当前安装包使用本机签名，尚未通过 Apple 公证。如果 macOS 阻止打开，请先核对来源，参阅[首次打开说明](docs/guide.md#first-open)。
 
 ## 回来看进度时，怎么让声音停下来？
 
@@ -52,6 +52,12 @@
 - 在本机读取 Codex 可用的任务事件和时间，不上传聊天记录或命令。自动停声只比较系统活动计数和点击时间，不读取具体按键、输入文字或鼠标位置。
 - 使用默认的 `~/.codex` 数据目录。普通文字问句、延迟写入的审批日志，以及未同步到 Mac 的远端任务可能无法及时识别。当前版本只提供电脑端声音提醒。
 - [安装、排查和卸载](docs/guide.md) · [构建、测试与工作原理](docs/development.md) · [版本记录](CHANGELOG.md)
+
+## 开源许可
+
+Codex 小铃铛免费提供，采用 [MIT 许可证](LICENSE)。你可以使用、修改、分发和商用，也可以将它集成到闭源产品中。复制或分发软件的全部或实质性部分时，请保留原版权声明和许可声明。软件按现状提供，不附带担保。
+
+安装包内附 `LICENSE.txt`。安装后也可以点菜单栏铃铛，选择 **… → 关于 Codex 小铃铛** 查看完整条款。
 
 ## 作者
 

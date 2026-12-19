@@ -21,12 +21,17 @@ assert '{{' not in template and template.count('data:image/png;base64,')==4
 guide=out/'安装指南.html'
 guide.write_text(template)
 archive=out/f'CodexBell-{version}-macOS.zip'
+license_text=(root/'LICENSE').read_bytes()
+assert (app/'Contents/Resources/LICENSE.txt').read_bytes()==license_text
+assert info['BellAuthor'].encode() in license_text
+(out/'LICENSE.txt').write_bytes(license_text)
 with TemporaryDirectory(dir=root/'.build') as tmp:
     tmp=Path(tmp)
     stage=tmp/'Codex 小铃铛'
     stage.mkdir()
     shutil.copytree(app,stage/app.name,copy_function=shutil.copy)
     shutil.copyfile(guide,stage/guide.name)
+    (stage/'LICENSE.txt').write_bytes(license_text)
     z=tmp/archive.name
     # Store UTF-8 names explicitly so Archive Utility and cross-platform readers agree.
     with zipfile.ZipFile(z,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=9) as f:
@@ -48,6 +53,8 @@ with TemporaryDirectory(dir=root/'.build') as tmp:
     subprocess.run(['ditto','-x','-k',z,extract],check=True)
     unpacked=extract/stage.name/app.name
     assert (extract/stage.name/guide.name).read_bytes()==guide.read_bytes()
+    assert (extract/stage.name/'LICENSE.txt').read_bytes()==license_text
+    assert (unpacked/'Contents/Resources/LICENSE.txt').read_bytes()==license_text
     for exe in ['Contents/MacOS/CodexBell','Contents/Helpers/BellHook']:
         target=unpacked/exe
         assert target.stat().st_mode & 0o111

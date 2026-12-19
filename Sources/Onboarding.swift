@@ -13,6 +13,7 @@ private struct AuthorLine: View {
                 Link("@" + account, destination:address).help("在浏览器中查看作者的 GitHub 主页")
             }
             Spacer()
+            Text("MIT 许可 ·")
             Text("版本 " + version).monospacedDigit()
         }
         .font(.system(size:12)).foregroundStyle(.secondary)

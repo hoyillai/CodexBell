@@ -87,7 +87,16 @@ struct Panel: View {
                     Button("关于 Codex 小铃铛") {
                         DispatchQueue.main.async {
                             NSApp.activate(ignoringOtherApps: true)
-                            NSApp.orderFrontStandardAboutPanel(nil)
+                            if let url = Bundle.main.url(forResource:"LICENSE", withExtension:"txt"),
+                               let text = try? String(contentsOf:url, encoding:.utf8) {
+                                let credits = NSAttributedString(string:text, attributes:[
+                                    .font:NSFont.systemFont(ofSize:NSFont.smallSystemFontSize),
+                                    .foregroundColor:NSColor.labelColor
+                                ])
+                                NSApp.orderFrontStandardAboutPanel(options:[.credits:credits])
+                            } else {
+                                NSApp.orderFrontStandardAboutPanel(nil)
+                            }
                         }
                     }
                     Button("自定义声音文件夹…") {
