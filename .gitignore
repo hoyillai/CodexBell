@@ -1,0 +1,13 @@
+.build/
+.DS_Store
+dist/
+Release/
+Checks/
+*.log
+*.bak
+*.sqlite*
+*.xcuserstate
+__pycache__/
+.env
+.env.*
+打开 Codex 检查小铃铛.command

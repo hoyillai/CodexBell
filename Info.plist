@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleDevelopmentRegion</key><string>zh_CN</string>
+<key>CFBundleExecutable</key><string>CodexBell</string>
+<key>CFBundleDisplayName</key><string>Codex 小铃铛</string>
+<key>CFBundleName</key><string>Codex 小铃铛</string>
+<key>CFBundleIconFile</key><string>Bell.icns</string>
+<key>CFBundleIdentifier</key><string>local.hongyi.CodexBell</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+<key>CFBundleShortVersionString</key><string>1.2.1</string>
+<key>CFBundleVersion</key><string>4</string>
+<key>NSHumanReadableCopyright</key><string>© 2026 Hongyi Lai</string>
+<key>BellAuthor</key><string>Hongyi Lai</string>
+<key>BellGitHub</key><string>hoyillai</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>LSUIElement</key><true/>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSPrincipalClass</key><string>NSApplication</string>
+</dict></plist>

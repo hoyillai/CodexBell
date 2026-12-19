@@ -1,0 +1,17 @@
+{
+  "description": "Codex 小铃铛，仅在需要审批时向本机菜单栏发送会话标识和时间。没有审批输出。",
+  "hooks": {
+    "PermissionRequest": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$HOME/Applications/Codex 小铃铛.app/Contents/Helpers/BellHook\"",
+            "async": true,
+            "timeout": 3
+          }
+        ]
+      }
+    ]
+  }
+}

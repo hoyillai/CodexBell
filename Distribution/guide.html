@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="author" content="{{author}}">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:">
+<title>Codex 小铃铛 · 安装与使用</title>
+<style>
+:root{color-scheme:light dark;--page:#f6f7fa;--ink:#1b2030;--sub:#535d71;--surface:#fff;--line:#dfe4ee;--blue:#3453c7;--soft:#ecf1ff}
+*{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--ink);font:16px/1.78 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}main{max-width:1000px;margin:auto;padding:0 38px 58px}header,footer,.name{display:flex;align-items:center;gap:12px}header,footer{justify-content:space-between;color:var(--sub);font-size:13px}header{padding:25px 0 16px;border-bottom:1px solid var(--line)}.name{color:var(--ink);font-size:17px;font-weight:650;gap:7px}.name img{width:41px;margin-left:-4px}a{color:var(--blue);text-underline-offset:4px}nav{display:flex;gap:20px}nav a{text-decoration:none}a:hover{text-decoration:underline}h1,h2,p{margin:0}h1{text-wrap:balance;font-weight:700;font-size:clamp(28px,4.5vw,44px);letter-spacing:-.035em;line-height:1.26;margin:10px 0 15px}h2{font-size:24px;line-height:1.38;letter-spacing:-.02em}p{color:var(--sub)}strong{color:var(--ink);font-weight:620}article{padding:44px 0 33px}article p{font-size:17px}small,.kicker{font-weight:580;color:var(--blue);font-size:13px;letter-spacing:.015em}
+section{display:grid;grid-template-columns:1fr minmax(0,42%);align-items:center;gap:42px;background:var(--surface);border-radius:24px;border:1px solid var(--line);padding:34px 38px;margin-bottom:20px;scroll-margin-top:18px}
+section>div{min-width:0}.step{display:inline-block;color:var(--blue);background:var(--soft);padding:4px 12px;font-weight:650;font-size:13px;border-radius:20px;margin-bottom:13px}section p{margin-top:14px}figure{margin:0}figure img{width:100%;display:block;border:1px solid #1726581a;border-radius:14px;box-shadow:0 10px 28px #18285114;background:white}figure.narrow{max-width:298px;margin:auto}
+code,kbd{font: .9em/1.65 ui-monospace,SFMono-Regular,Menlo,monospace;overflow-wrap:anywhere;background:var(--soft);color:var(--blue);padding:.12em .38em;border-radius:5px}
+details{border-bottom:1px solid var(--line);padding:15px 0;font-size:15px}details:last-child{border-bottom:0}summary{font-weight:600;cursor:pointer;color:var(--ink)}summary::marker{color:var(--blue)}details p{font-size:14px;margin:10px 0 0}#security{margin-top:18px;border-radius:12px;background:var(--soft);padding:12px 15px}#security summary{color:var(--blue)}#faq{margin:37px 0 30px;padding:0 9px}#faq h2{margin-bottom:10px}footer{padding:22px 8px 0;border-top:1px solid var(--line)}aside{margin-top:16px;font-size:14px;color:var(--sub)}.note{font-size:13px;margin:14px 0 0}ul{padding-left:20px;margin:11px 0 0}li{margin:6px 0;color:var(--sub)}
+@media(max-width:740px){main{padding:0 17px 30px}header{padding-top:13px}.name{font-size:15px}nav{gap:13px}nav a:first-child{display:none}article{padding:28px 5px 24px}article p{font-size:15px}h1{font-size:clamp(22px,6.6vw,32px)}section{grid-template-columns:1fr;gap:24px;padding:24px 20px}h2{font-size:21px}figure{margin:auto;max-width:390px}footer{flex-wrap:wrap}body{font-size:15px}}
+@media(prefers-color-scheme:dark){:root{--page:#13151b;--surface:#1d2029;--line:#333a4c;--blue:#a4b8ff;--soft:#282f48;--ink:#f4f5fd;--sub:#bdc4d3}}
+@media print{section,details,figure{break-inside:avoid}nav{display:none}body{font-size:12px}main{padding:0}section{padding:18px}figure{max-width:230px}}
+</style></head>
+<body><main>
+<header><div class="name"><img src="{{icon}}" alt="">Codex 小铃铛</div><nav><a href="#start">安装</a><a href="#approval">审批提醒</a><a href="#faq">常见问题</a></nav></header>
+<article><div class="kicker">macOS 14 及以上 · Apple 芯片和 Intel · {{version}}</div>
+<h1>装好铃铛，安心切换窗口</h1>
+<p>先在这台 Mac 上用 Codex 开始一次本地对话。小铃铛会在任务结束或需要你回应时发声。</p>
+</article>
+<section id="start"><div><span class="step">第 1 步</span><h2>双击小铃铛，点「安装并启动」</h2>
+<p>在访达中双击 ZIP 解压。打开解压出的文件夹，双击蓝色铃铛图标的 <strong>Codex 小铃铛</strong>。在安装页点「安装并启动」。</p>
+<p>默认会在登录时启动，并为即时审批提醒添加本地配置。两个选项都可以关闭。基础功能无需终端、Python 或 Xcode。</p>
+<details id="security"><summary>第一次打开时，Mac 提示无法验证？</summary>
+<p>本版本只做了本机签名，尚未经过 Apple 公证。仅在你确认文件来源可信、没有被篡改时，在尝试打开后前往<strong>系统设置 → 隐私与安全性</strong>，找到小铃铛并点「仍要打开」，按 macOS 提示确认。切勿关闭系统安全保护。</p>
+<p>如果系统提示文件损坏、包含恶意软件、会损害电脑，或单位策略禁止安装，请停止安装并向分发者或管理员核实。<a href="https://support.apple.com/zh-cn/102445">查看 Apple 说明</a></p>
+</details></div>
+<figure><img src="{{install}}" alt="安装页，两个可选开关，右下角为安装并启动"></figure></section>
+<section id="approval"><div><span class="step">第 2 步</span><h2>听一声，确认审批提醒</h2>
+<p>看到「小铃铛已安装」后，点<strong>试听</strong>。能听到一声短铃，就可以开始使用。</p>
+<p>如果开启了即时审批提醒，请在 Codex 中打开<strong>设置 → Hooks</strong>，或从输入框附近的「Review hooks」进入。只核对 <code>PermissionRequest</code> 下的 <code>BellHook</code>，确认是小铃铛的助手后再选择信任。</p>
+<p>若没有这个入口，请点「打开终端版」。进入 Codex 界面后输入 <kbd>/hooks</kbd> 并回车。确认后可以关闭终端，平时不用再打开。</p>
+<aside>信任这个助手只让它报告审批事件。每条命令仍由你决定是否批准。跳过此步可能导致审批提示延迟或漏报。<a href="https://developers.openai.com/codex/hooks/">查看 Codex 说明</a></aside></div>
+<figure><img src="{{welcome}}" alt="完成页，顶部有试听，下面有两个打开 Codex 的入口"></figure></section>
+<section id="usage"><div><span class="step">第 3 步</span><h2>点「完成」，去菜单栏找铃铛</h2>
+<p>顶部总开关可以随时暂停提醒。点声音名称可换音色或导入音频，点 ▶ 试听。设置自动保存。</p>
+<ul><li><strong>任务结束</strong>后等约 2 秒，响一次 5 秒长音。</li><li><strong>需要回应</strong>时先叮一声。检测到你已回应，就会取消第二次提醒。</li><li><strong>6 秒后仍未回应</strong>，再播放一次长音。可以自行调节等待时间。</li></ul>
+<p><strong>想让声音马上停？</strong>在 Codex 桌面应用里打字、点击或滚动即可。哪怕 Codex 一直开在前台，也要有新的操作才会停声。或者在响铃时点一下菜单栏铃铛，再点一下打开设置。</p>
+<p>打字还没提交时，二次提醒仍会保留。你可以在面板中关闭「操作 Codex 时停声」。</p></div>
+<figure class="narrow"><img src="{{panel}}" alt="菜单栏面板，可调整三种声音、音量、时长和二次提醒"></figure></section>
+<div id="faq"><h2>常见问题</h2>
+<details><summary>怎么试用自动停声？会读取键盘内容吗？</summary><p>在 Codex 里发一个简短问题，保持窗口在前台，暂时别动键鼠。完成音响起后滚动一下，或在输入框开始打字。正常情况下长音会提前停止。这个测试请用实际任务，手动试听会保留你选择的时长。</p><p>小铃铛只在自动提醒播放期间检查前台应用和新的按键、点击或滚动次数等信息，不读取文字、具体按键或鼠标位置。只移动鼠标或看着屏幕不会触发停声。其他应用里的操作一般不会影响提醒。</p><p>输入判断以整个 Codex 桌面应用为单位，在同一应用的其他对话里操作也可能停掉正在播放的声音。各对话的倒计时仍然独立。系统未报告新操作、使用终端或远程控制时，可直接点菜单栏铃铛。确认问题和批准命令始终需要你自己提交。</p></details>
+<details><summary>怎样重新打开设置或补装审批提醒？</summary><p>点击屏幕顶部的铃铛，选择「… → 安装与使用」。若没有铃铛，在访达按 ⇧⌘G，输入 <code>~/Applications</code>，打开里面的 Codex 小铃铛。隐藏菜单栏时，把鼠标移到屏幕顶部。安装后可移走下载的副本。</p></details>
+<details><summary>为什么试听有声，但收不到提醒？</summary><p>确认总开关及对应提醒均已开启。小铃铛适用于在默认 <code>~/.codex</code> 目录记录任务状态的兼容版 Codex。先在本机运行一次新任务，再看面板是否显示「正在监听」。如果任务结束能响、审批不及时，请复核 Hook 信任，在新对话中验证，必要时等任务结束后重启 Codex。</p><p>远端任务要将可识别事件同步到本机才有机会提醒。普通文字提问、不同客户端的审批、特殊版本或自定义数据目录可能无法识别。即使窗口最小化也可监听，Mac 睡眠时不能发声。</p></details>
+<details><summary>试听也听不到，怎么办？</summary><p>调高小铃铛音量，再检查 Mac 是否静音，以及音频是否输出到了蓝牙耳机、显示器或其他设备。小铃铛直接使用 Mac 音频播放，不需要打开系统通知声音。</p></details>
+<details><summary>会改动哪些文件？会上传对话吗？</summary><p>应用在 <code>~/Applications/Codex 小铃铛.app</code>，自选音频在 <code>~/Library/Application Support/CodexBell/Sounds</code>。勾选即时审批提醒会在 <code>~/.codex/hooks.json</code> 中添加独立的异步助手。合并已有配置前保留 .bak 副本。助手命令路径以 <code>Codex 小铃铛.app/Contents/Helpers/BellHook</code> 结尾。</p><p>小铃铛本身不联网，不上传聊天记录。它在本机读取事件及时间，助手只传递会话标识和时间。遇到格式异常或冲突，不会强行改写原配置。</p></details>
+<details><summary>如何更新或卸载？</summary><p>更新时先点「… → 退出小铃铛」，再双击新版，点「更新并启动」。已有的声音和时间设置会保留。</p><p>卸载时先关闭「登录时自动启动」。在「… → 安装与使用」中选择「移除配置」，确认仅移除 BellHook。然后退出小铃铛，在访达打开 <code>~/Applications</code>，把小铃铛移到废纸篓。已导入的音频可自行保留。</p></details>
+</div>
+<footer><span>© 2026 {{author}} · <a href="https://github.com/{{account}}">@{{account}}</a> · 独立开发，与 OpenAI 无隶属关系</span><a href="#start">回到安装步骤 ↑</a></footer>
+</main></body></html>
