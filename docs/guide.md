@@ -25,11 +25,11 @@
 <details>
 <summary>可选的文件完整性检查</summary>
 
-把同一发行页的 ZIP 和同名 `.sha256` 文件下载到同一目录。1.2.2 的默认下载位置可使用以下命令。
+把同一发行页的 ZIP 和同名 `.sha256` 文件下载到同一目录。1.2.3 的默认下载位置可使用以下命令。
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c CodexBell-1.2.2-macOS.zip.sha256
+shasum -a 256 -c CodexBell-1.2.3-macOS.zip.sha256
 ```
 
 结果应为文件名和 `OK`。若不一致，请停止安装并重新获取原始文件。校验和用于比对文件，不能证明发布者身份。
@@ -90,4 +90,4 @@ shasum -a 256 -c CodexBell-1.2.2-macOS.zip.sha256
 
 **卸载**时先关掉「登录时自动启动」。如果启用过审批助手，进入 **… → 安装与使用 → 移除配置**，确认仅移除 BellHook。退出小铃铛后，从个人「应用程序」里把它移到废纸篓。自选音频在 `~/Library/Application Support/CodexBell/Sounds`，按需保留或备份。
 
-[返回项目首页](../README.md) · [Hongyi Lai](https://github.com/hoyillai)
+[返回项目首页](../README.md) · [Larry H Lai](https://github.com/hoyillai)
