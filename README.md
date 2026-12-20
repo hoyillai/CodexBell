@@ -4,10 +4,12 @@
 
 <h1 align="center">Codex 小铃铛</h1>
 
+<p align="center">第一作者 <strong>Jiaxin Ni</strong> · 第二作者 <a href="https://github.com/hoyillai">Larry H Lai</a></p>
+
 <p align="center">在 Mac 上等 Codex 跑任务时，放心去做别的事。需要你回应，或工作已经完成，它就会响。</p>
 
 <p align="center">
-  <strong><a href="https://github.com/hoyillai/CodexBell/releases/download/v1.2.3/CodexBell-1.2.3-macOS.zip">下载 macOS 版 1.2.3</a></strong> ·
+  <strong><a href="https://github.com/hoyillai/CodexBell/releases/download/v1.2.4/CodexBell-1.2.4-macOS.zip">下载 macOS 版 1.2.4</a></strong> ·
   <a href="docs/guide.md">图文教程</a> ·
   <a href="https://github.com/hoyillai/CodexBell/releases">全部版本</a>
 </p>
@@ -33,7 +35,7 @@
 
 ## 第一次使用
 
-1. 在这台 Mac 上用 Codex 开始一次本地对话，再下载上方的 **CodexBell-1.2.3-macOS.zip**。安装包内自带离线教程。
+1. 在这台 Mac 上用 Codex 开始一次本地对话，再下载上方的 **CodexBell-1.2.4-macOS.zip**。安装包内自带离线教程。
 2. 在访达解压，双击 **Codex 小铃铛**，点 **安装并启动**。应用装在个人「应用程序」目录，日常使用无需终端。
 3. 点 **试听**，再点 **完成**。屏幕顶部出现小铃铛，点开即可设置。
 
@@ -61,6 +63,7 @@ Codex 小铃铛免费提供，采用 [MIT 许可证](LICENSE)。你可以使用�
 
 ## 作者
 
-**Larry H Lai** · [@hoyillai](https://github.com/hoyillai)
+- 第一作者 **Jiaxin Ni**
+- 第二作者 **Larry H Lai** · [@hoyillai](https://github.com/hoyillai)
 
 © 2026 Larry H Lai。独立开发的 macOS 工具，与 OpenAI 无隶属关系。

@@ -1,5 +1,7 @@
 # 第一次使用 Codex 小铃铛
 
+第一作者 **Jiaxin Ni** · 第二作者 [**Larry H Lai**](https://github.com/hoyillai)
+
 建议先用耳机或扬声器播放一段熟悉的声音，确认 Mac 的音频输出位置。小铃铛会使用同一个输出设备。
 
 ## 1. 下载并安装
@@ -25,11 +27,11 @@
 <details>
 <summary>可选的文件完整性检查</summary>
 
-把同一发行页的 ZIP 和同名 `.sha256` 文件下载到同一目录。1.2.3 的默认下载位置可使用以下命令。
+把同一发行页的 ZIP 和同名 `.sha256` 文件下载到同一目录。1.2.4 的默认下载位置可使用以下命令。
 
 ```sh
 cd ~/Downloads
-shasum -a 256 -c CodexBell-1.2.3-macOS.zip.sha256
+shasum -a 256 -c CodexBell-1.2.4-macOS.zip.sha256
 ```
 
 结果应为文件名和 `OK`。若不一致，请停止安装并重新获取原始文件。校验和用于比对文件，不能证明发布者身份。
@@ -72,7 +74,7 @@ shasum -a 256 -c CodexBell-1.2.3-macOS.zip.sha256
 | 暂停所有提醒 | 关闭右上角总开关。重新打开后接收新事件 |
 | 让声音完整播放 | 关闭「操作 Codex 时停声」。已提交回答或审批仍会结束对应请求的提示音 |
 | 查看近期提醒 | 点 **… → 最近提醒**。本次运行最多保留八条提醒的时间和类型 |
-| 查看版本、作者与 MIT 许可 | 点 **… → 关于 Codex 小铃铛**。在 **安装与使用** 中还能打开作者主页 |
+| 查看版本、作者与 MIT 许可 | 点 **… → 关于 Codex 小铃铛**。在 **安装与使用** 中点击 Larry H Lai 可打开其 GitHub 主页 |
 
 ## 常见问题
 
@@ -90,4 +92,4 @@ shasum -a 256 -c CodexBell-1.2.3-macOS.zip.sha256
 
 **卸载**时先关掉「登录时自动启动」。如果启用过审批助手，进入 **… → 安装与使用 → 移除配置**，确认仅移除 BellHook。退出小铃铛后，从个人「应用程序」里把它移到废纸篓。自选音频在 `~/Library/Application Support/CodexBell/Sounds`，按需保留或备份。
 
-[返回项目首页](../README.md) · [Larry H Lai](https://github.com/hoyillai)
+[返回项目首页](../README.md)

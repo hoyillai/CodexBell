@@ -4,6 +4,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
 <meta name="author" content="{{author}}">
+<meta name="author" content="{{coauthor}}">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:">
 <title>Codex 小铃铛 · 安装与使用</title>
 <style>
@@ -22,6 +23,7 @@ details{border-bottom:1px solid var(--line);padding:15px 0;font-size:15px}detail
 <article><div class="kicker">macOS 14 及以上 · Apple 芯片和 Intel · {{version}}</div>
 <h1>装好铃铛，安心切换窗口</h1>
 <p>先在这台 Mac 上用 Codex 开始一次本地对话。小铃铛会在任务结束或需要你回应时发声。</p>
+<p class="note">第一作者 <strong>{{author}}</strong> · 第二作者 <a href="https://github.com/{{account}}">{{coauthor}}</a></p>
 </article>
 <section id="start"><div><span class="step">第 1 步</span><h2>双击小铃铛，点「安装并启动」</h2>
 <p>在访达中双击 ZIP 解压。打开解压出的文件夹，双击蓝色铃铛图标的 <strong>Codex 小铃铛</strong>。在安装页点「安装并启动」。</p>
@@ -51,5 +53,5 @@ details{border-bottom:1px solid var(--line);padding:15px 0;font-size:15px}detail
 <details><summary>会改动哪些文件？会上传对话吗？</summary><p>应用在 <code>~/Applications/Codex 小铃铛.app</code>，自选音频在 <code>~/Library/Application Support/CodexBell/Sounds</code>。勾选即时审批提醒会在 <code>~/.codex/hooks.json</code> 中添加独立的异步助手。合并已有配置前保留 .bak 副本。助手命令路径以 <code>Codex 小铃铛.app/Contents/Helpers/BellHook</code> 结尾。</p><p>小铃铛本身不联网，不上传聊天记录。它在本机读取事件及时间，助手只传递会话标识和时间。遇到格式异常或冲突，不会强行改写原配置。</p></details>
 <details><summary>如何更新或卸载？</summary><p>更新时先点「… → 退出小铃铛」，再双击新版，点「更新并启动」。已有的声音和时间设置会保留。</p><p>卸载时先关闭「登录时自动启动」。在「… → 安装与使用」中选择「移除配置」，确认仅移除 BellHook。然后退出小铃铛，在访达打开 <code>~/Applications</code>，把小铃铛移到废纸篓。已导入的音频可自行保留。</p></details>
 </div>
-<footer><span>© 2026 {{author}} · <a href="https://github.com/{{account}}">@{{account}}</a> · <a href="LICENSE.txt">MIT 开源许可</a> · 独立开发，与 OpenAI 无隶属关系</span><a href="#start">回到安装步骤 ↑</a></footer>
+<footer><span>{{copyright}} · <a href="LICENSE.txt">MIT 开源许可</a> · 独立开发，与 OpenAI 无隶属关系</span><a href="#start">回到安装步骤 ↑</a></footer>
 </main></body></html>

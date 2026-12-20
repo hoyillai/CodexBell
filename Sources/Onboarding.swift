@@ -5,12 +5,14 @@ private struct AuthorLine: View {
     var body: some View {
         let info = Bundle.main.infoDictionary ?? [:]
         let version = info["CFBundleShortVersionString"] as? String ?? ""
-        let author = info["BellAuthor"] as? String ?? ""
-        let account = info["BellGitHub"] as? String ?? ""
         HStack(spacing: 5) {
-            Text("作者 " + author)
-            if let address = URL(string:"https://github.com/" + account) {
-                Link("@" + account, destination:address).help("在浏览器中查看作者的 GitHub 主页")
+            Text("第一作者")
+            Text(BellCredits.first).fontWeight(.medium).foregroundStyle(.primary)
+            Text("· 第二作者")
+            if let address = BellCredits.secondProfile {
+                Link(BellCredits.second, destination:address).help("查看 " + BellCredits.second + " 的 GitHub 主页")
+            } else {
+                Text(BellCredits.second)
             }
             Spacer()
             Text("MIT 许可 ·")

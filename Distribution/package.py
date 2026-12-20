@@ -9,7 +9,9 @@ app=dist/'Codex 小铃铛.app'
 info=plistlib.loads((app/'Contents/Info.plist').read_bytes())
 version=info['CFBundleShortVersionString']
 template=(root/'Distribution/guide.html').read_text().replace('{{version}}',version)
-template=template.replace('{{author}}',html.escape(info['BellAuthor'])).replace('{{account}}',html.escape(info['BellGitHub']))
+for tag,key in {'author':'BellAuthor','coauthor':'BellCoauthor','account':'BellCoauthorGitHub',
+                'copyright':'NSHumanReadableCopyright'}.items():
+    template=template.replace('{{'+tag+'}}',html.escape(info[key]))
 assets={'icon':'Bell.iconset/icon_128x128.png','install':'install.png','welcome':'welcome.png','panel':'new-panel.png'}
 for tag,name in assets.items():
     pic=root/'.build'/name
@@ -23,7 +25,9 @@ guide.write_text(template)
 archive=out/f'CodexBell-{version}-macOS.zip'
 license_text=(root/'LICENSE').read_bytes()
 assert (app/'Contents/Resources/LICENSE.txt').read_bytes()==license_text
-assert info['BellAuthor'].encode() in license_text
+# Authorship is independent of ownership of the copyright in the MIT notice.
+notice=info['NSHumanReadableCopyright'].replace('© ', 'Copyright (c) ',1)
+assert notice.encode() in license_text.splitlines()
 (out/'LICENSE.txt').write_bytes(license_text)
 with TemporaryDirectory(dir=root/'.build') as tmp:
     tmp=Path(tmp)

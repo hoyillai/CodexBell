@@ -1,6 +1,15 @@
 import SwiftUI
 import ServiceManagement
 
+enum BellCredits {
+    private static let info = Bundle.main.infoDictionary ?? [:]
+    static let first = info["BellAuthor"] as? String ?? ""
+    static let second = info["BellCoauthor"] as? String ?? ""
+    static let secondProfile = (info["BellCoauthorGitHub"] as? String)
+        .flatMap { URL(string:"https://github.com/" + $0) }
+    static let byline = "第一作者  " + first + "\n第二作者  " + second
+}
+
 struct Panel: View {
     @ObservedObject var model: BellModel
     private var healthy: Bool { model.info.health == "正在监听" }
@@ -87,16 +96,15 @@ struct Panel: View {
                     Button("关于 Codex 小铃铛") {
                         DispatchQueue.main.async {
                             NSApp.activate(ignoringOtherApps: true)
-                            if let url = Bundle.main.url(forResource:"LICENSE", withExtension:"txt"),
-                               let text = try? String(contentsOf:url, encoding:.utf8) {
-                                let credits = NSAttributedString(string:text, attributes:[
+                            let license = Bundle.main.url(forResource:"LICENSE", withExtension:"txt")
+                                .flatMap { try? String(contentsOf:$0, encoding:.utf8) }
+                            let credits = NSAttributedString(
+                                string: [BellCredits.byline, license].compactMap { $0 }.joined(separator:"\n\n"),
+                                attributes:[
                                     .font:NSFont.systemFont(ofSize:NSFont.smallSystemFontSize),
                                     .foregroundColor:NSColor.labelColor
                                 ])
-                                NSApp.orderFrontStandardAboutPanel(options:[.credits:credits])
-                            } else {
-                                NSApp.orderFrontStandardAboutPanel(nil)
-                            }
+                            NSApp.orderFrontStandardAboutPanel(options:[.credits:credits])
                         }
                     }
                     Button("自定义声音文件夹…") {

@@ -9,11 +9,12 @@
 <key>CFBundleIdentifier</key><string>local.hongyi.CodexBell</string>
 <key>CFBundlePackageType</key><string>APPL</string>
 <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
-<key>CFBundleShortVersionString</key><string>1.2.3</string>
-<key>CFBundleVersion</key><string>6</string>
+<key>CFBundleShortVersionString</key><string>1.2.4</string>
+<key>CFBundleVersion</key><string>7</string>
 <key>NSHumanReadableCopyright</key><string>© 2026 Larry H Lai</string>
-<key>BellAuthor</key><string>Larry H Lai</string>
-<key>BellGitHub</key><string>hoyillai</string>
+<key>BellAuthor</key><string>Jiaxin Ni</string>
+<key>BellCoauthor</key><string>Larry H Lai</string>
+<key>BellCoauthorGitHub</key><string>hoyillai</string>
 <key>LSMinimumSystemVersion</key><string>14.0</string>
 <key>LSUIElement</key><true/>
 <key>NSHighResolutionCapable</key><true/>

@@ -22,6 +22,12 @@ func rejected(_ title:String,_ block:() throws->Void) {
         let build=try loc.verifiedBuild(app)
         let first=try loc.place(app)
         ok(try loc.verifiedBuild(loc.target) == build,"copy to fresh home with non-ASCII path")
+        let plist = try Data(contentsOf:loc.target.appendingPathComponent("Contents/Info.plist"))
+        let info = try PropertyListSerialization.propertyList(from:plist,format:nil) as! [String:Any]
+        ok(info["BellAuthor"] as? String == "Jiaxin Ni" && info["BellCoauthor"] as? String == "Larry H Lai",
+           "installed app preserves author order")
+        ok(info["BellCoauthorGitHub"] as? String == "hoyillai" && info["NSHumanReadableCopyright"] as? String == "© 2026 Larry H Lai",
+           "profile and copyright stay separate from first author")
         ok(first.previous == nil && loc.isTarget(first.target),"identify installed path")
         first.finish()
         ok(!config.hasHome,"installation alone does not change Codex")
